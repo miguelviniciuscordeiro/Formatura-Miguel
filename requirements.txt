@@ -1,0 +1,8 @@
+
+
+discord.py[voice]>=2.5,<3
+python-dotenv>=1,<2
+openai>=1.68
+spotipy
+aiohttp
+

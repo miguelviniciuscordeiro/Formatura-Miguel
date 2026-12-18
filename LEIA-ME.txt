@@ -1,0 +1,5 @@
+KOROK BOT 2.0 - etapa 1
+Extraia em uma pasta. Configure seu .env. Se quiser migrar dados do RUY BOT 2.0, copie ruy.db para esta pasta com o nome korok.db.
+Execute pip install -r requirements.txt e python korok.py.
+Use /enquete para abrir o editor. O bot precisa da permissão Criar enquetes e Enviar mensagens.
+Enquetes nativas persistem mesmo com o bot desligado. Votos não são anônimos. Não há edição, cores ou imagens personalizadas nesta etapa.
